@@ -29,10 +29,8 @@
 
 # 🌐 Where to find me
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gabrielareis-dev)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/gabrielareis-dev)
-
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](SEULINK)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](SEULINK)
 
 ---
 
@@ -41,3 +39,11 @@
 - Studying Software Engineering
 - Building personal and academic projects
 - Looking for my first opportunity in tech
+
+---
+
+# 📊 GitHub Stats
+
+![Gabriela's GitHub stats](https://github-readme-stats.vercel.app/api?username=gabrielareis-dev&show_icons=true&theme=tokyonight)
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=gabrielareis-dev&layout=compact&theme=tokyonight)

@@ -1,6 +1,6 @@
 # Hi, I´m Gabriela Reis
 
-**Software Engineering student focused on software development, databases, APIs, and modern web applications.
+**Software Engineering student focused on software development, databases, APIs, and modern web applications.**
 
 ---
 
